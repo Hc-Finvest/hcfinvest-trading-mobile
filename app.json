@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "ProfitVision",
+    "slug": "profitvisionfx",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/profitvision_logo.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/profitvision_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        }
+      },
+      "bundleIdentifier": "com.profitvisionfx.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/profitvision_logo.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.profitvisionfx.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "806ce448-a93e-4075-b734-25e82cdfadec"
+      }
+    },
+    "owner": "shivam92388",
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
